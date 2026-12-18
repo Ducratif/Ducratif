@@ -6,6 +6,30 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2500&pause=800&center=true&vCenter=true&width=760&lines=Ducratif+%E2%80%A2+Full-Stack+Developer;Discord+Bots+%E2%80%A2+FiveM+(ESX)+%E2%80%A2+Web+Apps+%E2%80%A2+C%23+Tools;Building+clean+systems%2C+reliable+automation%2C+and+polished+UX" alt="Typing SVG" />
 
+
+<br/>
+
+<div align="center">
+
+  <table>
+    <tr>
+      <td bgcolor="#111318" align="left">
+        <h4>🔴 DISCORD STATUS UPDATE · BANNED</h4>
+        <h2>Changement de compte Discord</h2>
+        <p>Mon compte Discord principal a été banni.<br/>
+        Je suis désormais de retour sur mon ancien compte.</p>
+        <hr/>
+        <sub>MON NOUVEAU POINT DE CONTACT</sub>
+        <h2>🟠 OldModz95</h2>
+      </td>
+    </tr>
+  </table>
+
+</div>
+
+<br/>
+
+
 <br/>
 
 <a href="https://ducratif.com" target="_blank">
