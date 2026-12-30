@@ -20,7 +20,7 @@
         Je suis désormais de retour sur mon ancien compte.</p>
         <hr/>
         <sub>MON NOUVEAU POINT DE CONTACT</sub>
-        <h2>🟠 OldModz95</h2>
+        <h2>🟠 Ducratifoff</h2>
       </td>
     </tr>
   </table>
