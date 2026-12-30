@@ -39,8 +39,8 @@
   <img src="https://img.shields.io/badge/Base GuerreRP (FiveM)-0D1117?style=for-the-badge&logo=rockstar-games&logoColor=white" />
 </a>
 <br>
-<a href="https://discord.gg/kpD8pQBBWm" target="_blank">
-  <img src="https://img.shields.io/badge/Discord%20DucraShop-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+<a href="https://discord.gg/sWcw9Gtd36" target="_blank">
+  <img src="https://img.shields.io/badge/Discord%20DucraDev-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
 </a>
 <br>
 <a href="https://www.google.com/search?q=ducratif" target="_blank">
