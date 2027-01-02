@@ -48,7 +48,7 @@ if (catalogue) {
       if (matches) visible++;
     }
     empty.hidden = visible !== 0;
-    count.textContent = visible === 1 ? "1 script trouvé" : visible + " scripts trouvés";
+    count.textContent = counted(visible,'script trouvé|scripts trouvés','script found|scripts found','скрипт найден|скрипта найдено|скриптов найдено');
   }
   function selectFilter(value) {
     filter = value;
@@ -73,10 +73,10 @@ for (const button of document.querySelectorAll("[data-copy]")) {
   button.addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(block.textContent.trim());
-      button.textContent = "Copié";
+      button.textContent = dd("Copié","Copied","Скопировано");
     } catch {
-      button.textContent = "Copie indisponible";
+      button.textContent = dd("Copie indisponible","Could not copy","Не удалось скопировать");
     }
-    window.setTimeout(() => { button.textContent = "Copier"; }, 1800);
+    window.setTimeout(() => { button.textContent = dd("Copier","Copy","Копировать"); }, 1800);
   });
 }
